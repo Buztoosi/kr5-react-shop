@@ -1,0 +1,199 @@
+/* ======================================================================
+   Глобальные стили: переменные «бумажной» темы El Papel, базовые
+   элементы, кнопки и поля форм.
+   ====================================================================== */
+
+:root {
+  --bg: #fffdf6;
+  --paper: #fff7ea;
+  --ink: #2b2118;
+  --ink-soft: #6f6257;
+  --line: #e6d9c3;
+  --clay: #b3541e;
+  --clay-dark: #93420f;
+  --bar: #241a12;
+  --on-bar: #f6ecdc;
+  --ok: #1e7d46;
+  --ok-bg: #e3f3e9;
+  --off: #8c4b3f;
+  --off-bg: #f7e5e0;
+  --error: #b3261e;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 10px 24px rgba(43, 33, 24, 0.08);
+  --font-display: "Georgia", "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  line-height: 1.25;
+  margin: 0 0 0.6em;
+}
+
+h1 {
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+}
+
+h2 {
+  font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+}
+
+h3 {
+  font-size: 1.05rem;
+}
+
+p {
+  margin: 0 0 0.7em;
+}
+
+a {
+  color: var(--clay);
+}
+
+code {
+  background: var(--paper);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+/* --- Кнопки --- */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4em;
+  padding: 0.65em 1.3em;
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow);
+}
+
+.button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.button--primary {
+  background: var(--clay);
+  color: #fff;
+}
+
+.button--primary:hover:not(:disabled) {
+  background: var(--clay-dark);
+}
+
+.button--secondary {
+  background: transparent;
+  color: var(--clay);
+  border-color: var(--clay);
+}
+
+.button--secondary:hover:not(:disabled) {
+  background: var(--paper);
+}
+
+/* --- Поля формы --- */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+.field__label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.field__input {
+  width: 100%;
+  padding: 0.7em 0.9em;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.field__input:focus {
+  outline: none;
+  border-color: var(--clay);
+  box-shadow: 0 0 0 3px rgba(179, 84, 30, 0.15);
+}
+
+.field__input--invalid {
+  border-color: var(--error);
+}
+
+.field__input--invalid:focus {
+  box-shadow: 0 0 0 3px rgba(179, 38, 30, 0.12);
+}
+
+textarea.field__input {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.field__hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.field__error {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--error);
+}
+
+.field--checkbox {
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.field__checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  cursor: pointer;
+}
+
+.field__checkbox input {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-top: 0.25rem;
+  accent-color: var(--clay);
+}
