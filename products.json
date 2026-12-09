@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "title": "Ручка «Гелиос» синяя",
+    "category": "writing",
+    "price": 180,
+    "discountPercent": 0,
+    "rating": 4.6,
+    "isAvailable": true,
+    "description": "Гелевая ручка с наконечником 0,5 мм и быстросохнущими чернилами: ровная линия без клякс, удобно вести конспекты и подписывать документы.",
+    "image": "gelios-480.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Текстовыделитель «Сонет», набор 4 цвета",
+    "category": "writing",
+    "price": 320,
+    "discountPercent": 15,
+    "rating": 4.7,
+    "isAvailable": true,
+    "description": "Набор из четырёх пастельных текстовыделителей со скошенным наконечником: две линии толщины, чернила не просвечивают на обратную сторону листа.",
+    "image": "sonet-480.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Карандаш «Меридиан» HB",
+    "category": "writing",
+    "price": 150,
+    "discountPercent": 10,
+    "rating": 4.3,
+    "isAvailable": true,
+    "description": "Механический карандаш с грифелем 0,7 мм, упором для пальца и ластиком в колпачке — для черчения и быстрых заметок.",
+    "image": "meridian-480.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Блокнот «Альтаир» в клетку, А5",
+    "category": "paper",
+    "price": 240,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "isAvailable": true,
+    "description": "Блокнот на спирали, 96 листов плотной бумаги 100 г/м²: раскрывается плоско, страницы отделяются аккуратно по перфорации.",
+    "image": "altair-480.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Бумага A4 «Снегирёк», 500 листов",
+    "category": "paper",
+    "price": 420,
+    "discountPercent": 20,
+    "rating": 4.4,
+    "isAvailable": true,
+    "description": "Офисная бумага плотностью 80 г/м² для принтеров и копиров: ровная белизна, не заминается при двусторонней печати.",
+    "image": "a4-480.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Папка-регистратор «Фолиант», 80 мм",
+    "category": "organizers",
+    "price": 210,
+    "discountPercent": 0,
+    "rating": 4.1,
+    "isAvailable": false,
+    "description": "Регистратор А4 с рычажным механизмом и армированным корешком: вмещает до 700 листов, корешок с наклейками для подписи.",
+    "image": "foliant-480.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Ножницы «Резчик», 180 мм",
+    "category": "tools",
+    "price": 290,
+    "discountPercent": 0,
+    "rating": 4.5,
+    "isAvailable": true,
+    "description": "Канцелярские ножницы из нержавеющей стали с прорезиненными ручками: не скользят в руке и режут картон до 2 мм.",
+    "image": "rezchik-480.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Степлер «Пресс» №24",
+    "category": "tools",
+    "price": 350,
+    "discountPercent": 5,
+    "rating": 4.2,
+    "isAvailable": true,
+    "description": "Степлер до 25 листов с регулируемым упором и работой на скобах №24/6 и №24/8. В комплекте демпфер скоб.",
+    "image": "press-480.jpg"
+  }
+]
